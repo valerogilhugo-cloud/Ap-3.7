@@ -1,0 +1,29 @@
+# 1
+grep -o 'agujero' anillo.txt
+
+# 2
+grep -oi 'agujero' anillo.txt
+
+# 3
+grep -ow 'anillo' anillo.txt
+
+# 4
+grep -invi 'anillo' anillo.txt
+
+# 5
+grep '^Frodo' anillo.txt
+
+# 6
+grep 'Mordor$' anillo.txt
+
+# 7
+grep '.*ue' anillo.txt
+
+# 8
+grep -B 2 -w 'elfo' anillo.txt
+
+# 9
+grep -i -A 1 'compañía' anillo.txt
+
+# 10
+grep 'Gandalf.*Gris\|Gris.*Gandalf' anillo.txt
